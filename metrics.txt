@@ -1,0 +1,31 @@
+ОТЧЁТ ПО МЕТРИКАМ — прогнозирование возрастного ограничения
+
+Лучшая модель: LogReg
+
+Сравнение моделей (CV macro-F1):
+  LogReg           : 0.381
+  RandomForest     : 0.363
+  GradientBoosting : 0.363
+
+Baseline (most_frequent) accuracy: 0.381
+
+=== ТЕСТОВАЯ ВЫБОРКА ===
+Accuracy   : 0.411
+Macro F1   : 0.387
+ROC-AUC    : 0.540  (macro, one-vs-rest)
+
+=== СВЕЖИЕ (ОТЛОЖЕННЫЕ) ДАННЫЕ ===
+Accuracy   : 0.367
+Macro F1   : 0.361
+ROC-AUC    : 0.566
+
+Подробный отчёт по классам (тест):
+                          precision    recall  f1-score   support
+
+0+ / Семейный (для всех)       0.42      0.36      0.39        75
+      12+ / Подростковый       0.24      0.24      0.24        50
+          18+ / Взрослый       0.51      0.57      0.54        77
+
+                accuracy                           0.41       202
+               macro avg       0.39      0.39      0.39       202
+            weighted avg       0.41      0.41      0.41       202
