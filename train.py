@@ -1,12 +1,4 @@
 """
-train.py — обучение модели прогнозирования возрастного ограничения
-по текстовому описанию фильма (Overview).
-
-Задача: многоклассовая классификация текста (3 группы: family / teen / adult).
-Признаки: TF-IDF по описанию.
-Модели: LogisticRegression, RandomForest, GradientBoosting.
-        Лучшая выбирается по macro-F1 на 5-fold кросс-валидации.
-
 Запуск:
     python train.py --data imdb_top_1000.csv
 

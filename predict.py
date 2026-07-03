@@ -1,10 +1,3 @@
-"""
-predict.py — общий модуль предсказания. Используется и веб-интерфейсом,
-и для быстрой проверки из консоли:
-
-    python predict.py "A retired hitman seeks revenge after a brutal murder."
-"""
-
 import re
 import sys
 import joblib

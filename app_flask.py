@@ -1,11 +1,3 @@
-"""
-app_flask.py — веб-интерфейс на Flask.
-
-Запуск:
-    python app_flask.py
-Затем открой в браузере http://127.0.0.1:5000
-"""
-
 from flask import Flask, request, render_template_string
 from predict import predict, load_model
 
